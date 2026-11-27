@@ -1,0 +1,3633 @@
+{
+"source": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar",
+"fetched": "2026-11-02",
+"lines": [
+{
+"name": "Adalar - Beşiktaş Hattı",
+"url": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/adalar-hatlari/adalar-besiktas-769",
+"piers": [
+"İskele 4"
+],
+"pier_match": "eşleşmedi: en çok Şehir Hatları hattı olan iskele (varsayım)"
+},
+{
+"name": "Kadıköy - Sarıyer",
+"url": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/bogaz-hatlari/kadikoy-sariyer-171",
+"piers": [
+"İskele 3",
+"İskele 4"
+],
+"pier_match": "deniz hattı verisi"
+},
+{
+"name": "Kadıköy - Beşiktaş",
+"url": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/istanbul-ici-hatlar/kadikoy-besiktas-165",
+"piers": [
+"İskele 3",
+"İskele 4",
+"İskele 5"
+],
+"pier_match": "deniz hattı verisi"
+},
+{
+"name": "Kadıköy - Haliç Hattı",
+"url": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/istanbul-ici-hatlar/kadikoy-halic-hatti-2017",
+"piers": [
+"İskele 4"
+],
+"pier_match": "eşleşmedi: en çok Şehir Hatları hattı olan iskele (varsayım)"
+},
+{
+"name": "Kadıköy - Kabataş",
+"url": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/istanbul-ici-hatlar/kadikoy-kabatas-766",
+"piers": [
+"İskele 4",
+"İskele 5"
+],
+"pier_match": "deniz hattı verisi"
+},
+{
+"name": "Kadıköy - Karaköy - Beşiktaş",
+"url": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/istanbul-ici-hatlar/kadikoy-karakoy-besiktas-768",
+"piers": [
+"İskele 3",
+"İskele 4",
+"İskele 5"
+],
+"pier_match": "deniz hattı verisi"
+},
+{
+"name": "Kadıköy - Karaköy - Eminönü",
+"url": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/istanbul-ici-hatlar/kadikoy-karakoy-eminonu-163",
+"piers": [
+"İskele 4",
+"İskele 5"
+],
+"pier_match": "deniz hattı verisi"
+}
+],
+"events": [
+{
+"kind": "dep",
+"t": "00:00",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "00:05",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "00:15",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "00:20",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "00:30",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "00:40",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "00:40",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "00:45",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "00:50",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "01:00",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "01:10",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "01:10",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "01:15",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "01:20",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "01:30",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "01:40",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "01:40",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "02:10",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "02:10",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "02:30",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "02:30",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "02:35",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "03:35",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "03:35",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "03:45",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "04:45",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "04:45",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "04:55",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "05:55",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "05:55",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "06:10",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "06:30",
+"days": [
+"sat",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "06:45",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "06:45",
+"days": [
+"sat",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "06:55",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "07:00",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "07:05",
+"days": [
+"sat",
+"wd"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "dep",
+"t": "07:10",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "07:15",
+"days": [
+"sat",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "07:20",
+"days": [
+"sat",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "07:20",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "07:35",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "07:35",
+"days": [
+"sat",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "07:40",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "07:40",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "07:40",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "07:45",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "07:50",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Sarıyer"
+},
+{
+"kind": "arr",
+"t": "07:50",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "07:55",
+"days": [
+"sat",
+"wd"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "dep",
+"t": "08:00",
+"days": [
+"sat",
+"wd"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "arr",
+"t": "08:00",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "08:00",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "08:05",
+"days": [
+"sat",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "08:10",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "08:10",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "08:10",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "08:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "08:20",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "08:30",
+"days": [
+"sat",
+"wd"
+],
+"line": "Adalar - Beşiktaş Hattı"
+},
+{
+"kind": "arr",
+"t": "08:30",
+"days": [
+"sat",
+"wd"
+],
+"line": "Adalar - Beşiktaş Hattı"
+},
+{
+"kind": "arr",
+"t": "08:30",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "08:30",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "08:30",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "08:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "08:40",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "08:40",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "08:40",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "08:45",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "08:50",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "08:55",
+"days": [
+"sat",
+"wd"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "dep",
+"t": "09:00",
+"days": [
+"sat",
+"wd"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "arr",
+"t": "09:00",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "09:00",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "09:00",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "09:05",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "09:10",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "09:10",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "09:10",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "09:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "09:20",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "09:30",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "09:30",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "09:30",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "09:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "09:40",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "09:40",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "09:40",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "09:45",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "09:55",
+"days": [
+"sun"
+],
+"line": "Adalar - Beşiktaş Hattı"
+},
+{
+"kind": "arr",
+"t": "09:55",
+"days": [
+"sun"
+],
+"line": "Adalar - Beşiktaş Hattı"
+},
+{
+"kind": "arr",
+"t": "09:55",
+"days": [
+"sat",
+"wd"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "arr",
+"t": "09:55",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "10:00",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "10:00",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "10:00",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "10:05",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "10:10",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "10:10",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "10:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "10:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "10:20",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "10:30",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "10:30",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "10:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "10:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "10:40",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "10:40",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "10:40",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "10:45",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "10:55",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "arr",
+"t": "10:55",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "11:00",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "arr",
+"t": "11:00",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "11:00",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "11:00",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "11:05",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "11:10",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "11:10",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "11:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "11:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "11:20",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "11:30",
+"days": [
+"sun"
+],
+"line": "Adalar - Beşiktaş Hattı"
+},
+{
+"kind": "arr",
+"t": "11:30",
+"days": [
+"sun"
+],
+"line": "Adalar - Beşiktaş Hattı"
+},
+{
+"kind": "arr",
+"t": "11:30",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "11:30",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "11:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "11:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "11:40",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "11:40",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "11:40",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "11:45",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "11:55",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "12:00",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "12:00",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "12:00",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "12:05",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "12:10",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "12:10",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "12:10",
+"days": [
+"sun"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "12:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "12:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "12:20",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "12:30",
+"days": [
+"sat",
+"wd"
+],
+"line": "Adalar - Beşiktaş Hattı"
+},
+{
+"kind": "arr",
+"t": "12:30",
+"days": [
+"sat",
+"wd"
+],
+"line": "Adalar - Beşiktaş Hattı"
+},
+{
+"kind": "arr",
+"t": "12:30",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "12:30",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "12:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "12:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "12:40",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "12:40",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "12:40",
+"days": [
+"sun"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "12:40",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "12:45",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "12:55",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "arr",
+"t": "12:55",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "13:00",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "arr",
+"t": "13:00",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "13:00",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "13:00",
+"days": [
+"sun"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "13:00",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "13:05",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "13:10",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "13:10",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "13:10",
+"days": [
+"sun"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "13:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "13:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "13:20",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "13:30",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "13:30",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "13:30",
+"days": [
+"sun"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "13:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "13:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "13:40",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "13:40",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "13:40",
+"days": [
+"sun"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "13:40",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "13:45",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "13:55",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "14:00",
+"days": [
+"sun"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "arr",
+"t": "14:00",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "14:00",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "14:00",
+"days": [
+"sun"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "14:00",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "14:05",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "14:10",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "14:10",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "14:10",
+"days": [
+"sun"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "14:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "14:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "14:20",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "14:30",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "14:30",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "14:30",
+"days": [
+"sun"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "14:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "14:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "14:40",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "14:40",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "14:40",
+"days": [
+"sun"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "14:40",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "14:45",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "14:55",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "arr",
+"t": "14:55",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "15:00",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "arr",
+"t": "15:00",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "15:00",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "15:00",
+"days": [
+"sun"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "15:00",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "15:05",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "15:10",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "15:10",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "15:10",
+"days": [
+"sun"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "15:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "15:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "15:20",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "15:30",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "15:30",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "15:30",
+"days": [
+"sun"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "15:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "15:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "15:40",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "15:40",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "15:40",
+"days": [
+"sun"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "15:40",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "15:45",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "15:55",
+"days": [
+"sun"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "arr",
+"t": "15:55",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "16:00",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "16:00",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "16:00",
+"days": [
+"sun"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "16:00",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "16:05",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "16:05",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "dep",
+"t": "16:10",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "16:10",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "16:10",
+"days": [
+"sun"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "16:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "16:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "16:20",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "16:30",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "16:30",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "16:30",
+"days": [
+"sun"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "16:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "16:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "16:40",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "16:40",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "16:40",
+"days": [
+"sun"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "16:40",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "16:45",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "16:55",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "arr",
+"t": "16:55",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "17:00",
+"days": [
+"sat",
+"wd"
+],
+"line": "Adalar - Beşiktaş Hattı"
+},
+{
+"kind": "arr",
+"t": "17:00",
+"days": [
+"sat",
+"wd"
+],
+"line": "Adalar - Beşiktaş Hattı"
+},
+{
+"kind": "dep",
+"t": "17:00",
+"days": [
+"sun"
+],
+"line": "Adalar - Beşiktaş Hattı"
+},
+{
+"kind": "arr",
+"t": "17:00",
+"days": [
+"sun"
+],
+"line": "Adalar - Beşiktaş Hattı"
+},
+{
+"kind": "arr",
+"t": "17:00",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "17:00",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "17:00",
+"days": [
+"sun"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "17:00",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "17:05",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "17:05",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "dep",
+"t": "17:10",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "17:10",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "17:10",
+"days": [
+"sun"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "17:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "17:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "17:20",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "17:30",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "17:30",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "17:30",
+"days": [
+"sun"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "17:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "17:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "17:40",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "17:40",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "17:40",
+"days": [
+"sun"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "17:40",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "17:45",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "17:55",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "arr",
+"t": "17:55",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "18:00",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "18:00",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "18:00",
+"days": [
+"sun"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "18:00",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "18:05",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "18:10",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "dep",
+"t": "18:10",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "18:10",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "18:10",
+"days": [
+"sun"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "18:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "18:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "18:20",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "18:30",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "18:30",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "18:30",
+"days": [
+"sun"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "18:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "18:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "18:40",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "18:40",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "18:40",
+"days": [
+"sun"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "18:40",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "18:45",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "18:55",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "arr",
+"t": "18:55",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "19:00",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "19:00",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "19:00",
+"days": [
+"sun"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "19:00",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "19:05",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "19:10",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "dep",
+"t": "19:10",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "19:10",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "19:10",
+"days": [
+"sun"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "19:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "19:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "19:20",
+"days": [
+"sat",
+"wd"
+],
+"line": "Adalar - Beşiktaş Hattı"
+},
+{
+"kind": "arr",
+"t": "19:20",
+"days": [
+"sat",
+"wd"
+],
+"line": "Adalar - Beşiktaş Hattı"
+},
+{
+"kind": "dep",
+"t": "19:20",
+"days": [
+"sun"
+],
+"line": "Adalar - Beşiktaş Hattı"
+},
+{
+"kind": "arr",
+"t": "19:20",
+"days": [
+"sun"
+],
+"line": "Adalar - Beşiktaş Hattı"
+},
+{
+"kind": "dep",
+"t": "19:20",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "19:30",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Sarıyer"
+},
+{
+"kind": "arr",
+"t": "19:30",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "19:30",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "19:30",
+"days": [
+"sun"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "19:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "19:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "19:40",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "19:40",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "19:40",
+"days": [
+"sun"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "19:40",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "19:45",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "19:55",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "arr",
+"t": "19:55",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "20:00",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "20:00",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "20:00",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "20:05",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "20:10",
+"days": [
+"sun"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "dep",
+"t": "20:10",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "20:10",
+"days": [
+"sat"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "20:10",
+"days": [
+"sun"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "20:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "20:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "20:20",
+"days": [
+"sun"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "20:30",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "20:30",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "20:30",
+"days": [
+"sun"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "20:30",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "20:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "20:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "20:40",
+"days": [
+"wd"
+],
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "20:45",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "20:55",
+"days": [
+"sun"
+],
+"line": "Kadıköy - Haliç Hattı"
+},
+{
+"kind": "arr",
+"t": "20:55",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "21:00",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "21:00",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "21:05",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "21:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "21:20",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "21:25",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "21:30",
+"days": [
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "21:30",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "21:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "21:35",
+"days": [
+"sat"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "arr",
+"t": "21:35",
+"days": [
+"sun"
+],
+"est": true,
+"line": "Kadıköy - Kabataş"
+},
+{
+"kind": "dep",
+"t": "21:45",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "21:50",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "22:00",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "22:05",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "22:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "22:20",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "22:30",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "22:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "22:45",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "22:50",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "23:00",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "23:05",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "23:15",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "23:20",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "dep",
+"t": "23:30",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+},
+{
+"kind": "arr",
+"t": "23:35",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"est": true,
+"line": "Kadıköy - Beşiktaş"
+},
+{
+"kind": "dep",
+"t": "23:45",
+"days": [
+"sat",
+"sun"
+],
+"line": "Kadıköy - Karaköy - Beşiktaş"
+},
+{
+"kind": "arr",
+"t": "23:50",
+"days": [
+"sat",
+"sun",
+"wd"
+],
+"line": "Kadıköy - Karaköy - Eminönü"
+}
+],
+"notes": "Şehir Hatları resmî tarifesi (Kadıköy kalkış ve varışları). Gün türü: wd hafta içi, sat cumartesi, sun pazar ve resmî tatil. est: true olan varışlar tarifede Kadıköy sütunu olmayan dönüş tablolarından, karşı iskele kalkışı + 20 dk sefer süresi varsayımıyla türetildi. Tarife yolcu sayısı içermez; özel işletmeciler (Turyol vb.) bu tarifede yoktur."
+}
