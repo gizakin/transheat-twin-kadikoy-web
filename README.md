@@ -13,6 +13,19 @@ TRANSHEAT TWIN, kentsel ısı adası etkisini ulaşım ve yaya hareketliliğiyle
 dijital ikiz ve karar destek prototipidir. Uydu yüzey sıcaklığını (Landsat), gölge geometrisini, İBB canlı trafik, hava durumu
 ve hava kalitesi verilerini ve 24 saatlik yaya ajan simülasyonunu tek ortamda birleştirir.
 
+## Dil desteği / Language support
+
+Platform **Türkçe ve İngilizce** kullanılabilir. Sağ üstteki **TR | EN** düğmesiyle dil, sayfa yeniden yüklenmeden
+değiştirilir; harita, katmanlar ve senaryo olduğu gibi kalır. Varsayılan dil Türkçedir (tarayıcı dili İngilizceyse ilk
+açılışta İngilizce gelir) ve seçim tarayıcıda saklanır. Göstergeler, hesap açıklamaları, senaryo sonuçları, yardım,
+rapor ve dışa aktarılan görseller seçili dilde üretilir; sayı, tarih ve saat biçimleri dile uyar.
+
+The platform is available in **Turkish and English**. Use the **TR | EN** switch at the top right to change the language
+without reloading the page; the map, layers and scenario stay as they are. Turkish is the default (on a first visit an
+English browser opens it in English) and the choice is remembered in the browser. Indicators, calculation notes, scenario
+results, help, the report and exported images are produced in the selected language, with matching number, date and
+time formats.
+
 ## Kaynak kod
 
 Kaynak kod herkese açık değildir. Kod, yöntem ya da iş birliği talepleri için LinkedIn üzerinden mesaj gönderebilirsiniz:
